@@ -90,6 +90,4 @@ MIT License - Feel free to use this project for educational purposes
 
 Student Registration System
 
-##Demo
- Running on http://127.0.0.1:5000
- 
+
