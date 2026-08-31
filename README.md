@@ -90,4 +90,6 @@ MIT License - Feel free to use this project for educational purposes
 
 Student Registration System
 
+Your site is live at https://anithamani03.github.io/Student-Reg/
+
 
